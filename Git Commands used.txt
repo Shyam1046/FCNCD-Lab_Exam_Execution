@@ -1,0 +1,7 @@
+-git init : This command is used to initialize git in your local repository
+-git add . : This command is used to add the files in your local repository to the staging area
+-git commit -m "Message" : This command is used to finalize the changes made in your local repository
+-git remote origin "Remote Repo url" : This command is used to link your local repository to the remote repository
+-git branch main : This command is used to create a main branch within your local repository
+-git push -u origin main : This command is used to push your files from local repository to the remote repository
+-git status : This command is used to verify the status of your project files at any point throughout the process
